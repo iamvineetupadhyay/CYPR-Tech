@@ -353,6 +353,6 @@ Backend   ->  http://localhost:8080
 
 **Vineet Kumar Upadhyay**
 
-Java Backend Developer
+Java Backend Developer.
 
 Spring Boot • Docker • PostgreSQL • REST APIs • React
